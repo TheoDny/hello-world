@@ -54,6 +54,8 @@ bun run build
 
 ## Docker
 
+The build stage uses **Bun 1.4+** so it can read `bun.lock` (`lockfileVersion: 2`).
+
 `VITE_*` variables are baked into the static bundle at **build** time. Set them in `.env` (or your shell) before building the image.
 
 ```sh
