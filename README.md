@@ -51,3 +51,21 @@ bun dev
 ```sh
 bun run build
 ```
+
+## Docker
+
+`VITE_*` variables are baked into the static bundle at **build** time. Set them in `.env` (or your shell) before building the image.
+
+```sh
+cp .env.example .env
+docker compose up --build
+```
+
+Open [http://localhost:8080](http://localhost:8080) (override the host port with `PORT=3000 docker compose up --build`).
+
+Build the image without Compose:
+
+```sh
+docker build --build-arg VITE_TEST_MESSAGE="Hello from Docker" -t hello-world .
+docker run --rm -p 8080:80 hello-world
+```

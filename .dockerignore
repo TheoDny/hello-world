@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+*.md
+.env
+.env.*
+!.env.example
+graft
+coverage
+.vscode
+.idea
+*.log
+Dockerfile
+docker-compose.yml
